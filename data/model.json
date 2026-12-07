@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-11-30T21:11:28.950582+00:00",
+  "trained_at": "2026-12-07T21:38:43.194028+00:00",
   "source_model": "best_match",
   "outdoor_start": "2026-07-13 19:00:00+00:00",
   "site_start": {
@@ -11,22 +11,22 @@
     "temp_f": {
       "fc_col": "temperature_2m",
       "method": "ridge",
-      "n_train": 7040,
-      "source_model": "ncep_nbm_conus",
-      "span_days": 39,
+      "n_train": 8376,
+      "source_model": "blend:knmi_seamless+metno_seamless+ncep_nbm_conus",
+      "span_days": 46,
       "use_doy": false,
       "lgbm_eligible": false,
       "recent_holdout": {
         "method": "ridge",
-        "mae": 2.965,
-        "raw_mae": 4.202,
+        "mae": 2.933,
+        "raw_mae": 3.08,
         "n": 1336
       },
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 4.951,
-        "bias": 3.884,
-        "ridge": 2.877
+        "raw": 4.019,
+        "bias": 3.86,
+        "ridge": 2.914
       },
       "params": {
         "features": [
@@ -37,219 +37,202 @@
           "cloud"
         ],
         "scale_mean": [
-          38.50081,
+          38.45111,
           3.5,
-          0.007079,
-          -0.003748,
-          53.275284
+          0.006777,
+          -0.003627,
+          59.583572
         ],
         "scale_std": [
-          8.623399,
+          8.323191,
           2.291288,
-          0.705973,
-          0.708194,
-          27.671989
+          0.705982,
+          0.708188,
+          33.783719
         ],
         "coef": [
-          9.443986,
-          0.339653,
-          1.097459,
-          -0.925334,
-          -1.133733
+          9.35546,
+          0.328836,
+          0.90121,
+          -0.398453,
+          -1.017964
         ],
-        "intercept": 42.467557
+        "intercept": 41.264565
       },
       "bands": {
         "0": [
-          -7.55,
-          0.55
+          -6.41,
+          1.32
         ],
         "1": [
-          -8.05,
-          0.3
+          -6.79,
+          1.58
         ],
         "2": [
-          -8.56,
-          0.86
+          -7.32,
+          1.76
         ],
         "3": [
-          -8.71,
-          1.25
+          -7.43,
+          1.88
         ],
         "4": [
-          -9.2,
-          1.46
+          -8.48,
+          1.69
         ],
         "5": [
-          -10.16,
-          2.55
+          -9.29,
+          2.18
         ],
         "6": [
-          -11.06,
-          3.1
+          -10.6,
+          3.79
         ],
         "7": [
-          -12.76,
-          3.85
+          -10.81,
+          4.21
         ]
       }
     },
     "humidity_pct": {
       "fc_col": "relative_humidity_2m",
       "method": "raw",
-      "n_train": 7040,
+      "n_train": 8376,
       "source_model": "blend:ecmwf_aifs025_single+ecmwf_ifs025+gem_seamless+gfs_hrrr+gfs_seamless+icon_seamless+jma_seamless+knmi_seamless+meteofrance_seamless+metno_seamless+ukmo_seamless",
-      "span_days": 39,
+      "span_days": 46,
       "use_doy": false,
       "lgbm_eligible": false,
-      "recent_holdout": null,
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "recent_holdout": {
+        "method": "ridge",
+        "mae": 7.231,
+        "raw_mae": 7.037,
+        "n": 1336
+      },
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 10.126,
-        "bias": 12.337,
-        "ridge": 10.077
+        "raw": 9.633,
+        "bias": 10.827,
+        "ridge": 8.229
       },
       "params": {},
       "bands": {
         "0": [
-          -4.64,
-          14.69
+          -5.15,
+          14.24
         ],
         "1": [
-          -5.6,
-          15.14
+          -5.79,
+          14.75
         ],
         "2": [
-          -4.71,
-          20.61
+          -5.1,
+          19.7
         ],
         "3": [
-          -6.2,
-          20.3
+          -6.24,
+          19.8
         ],
         "4": [
-          -7.39,
-          20.44
+          -7.19,
+          20.19
         ],
         "5": [
-          -8.18,
-          20.89
+          -8.33,
+          20.28
         ],
         "6": [
-          -8.56,
-          22.33
+          -8.49,
+          21.5
         ],
         "7": [
-          -8.14,
-          23.01
+          -8.17,
+          22.67
         ]
       }
     },
     "dewpoint_f": {
       "fc_col": "dew_point_2m",
-      "method": "ridge",
-      "n_train": 7040,
+      "method": "raw",
+      "n_train": 8376,
       "source_model": "blend:ecmwf_aifs025_single+ecmwf_ifs025+gem_seamless+gfs_hrrr+gfs_seamless+icon_seamless+jma_seamless+knmi_seamless+meteofrance_seamless+metno_seamless+ukmo_seamless",
-      "span_days": 39,
+      "span_days": 46,
       "use_doy": false,
       "lgbm_eligible": false,
       "recent_holdout": {
         "method": "ridge",
-        "mae": 3.119,
-        "raw_mae": 3.5,
-        "n": 1336
+        "mae": 2.777,
+        "raw_mae": 2.848,
+        "n": 1336,
+        "published": {
+          "improvement_pct": -0.3,
+          "hours": 166,
+          "share": 0.726,
+          "window": "last_7_days",
+          "bespoke_mae": 2.06,
+          "raw_mae": 2.06
+        }
       },
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 2.723,
-        "bias": 2.502,
-        "ridge": 2.47
+        "raw": 2.743,
+        "bias": 2.559,
+        "ridge": 2.546
       },
-      "params": {
-        "features": [
-          "fc",
-          "lead_d",
-          "sin_h",
-          "cos_h",
-          "cloud"
-        ],
-        "scale_mean": [
-          31.116484,
-          3.5,
-          0.007079,
-          -0.003748,
-          57.200918
-        ],
-        "scale_std": [
-          8.386017,
-          2.291288,
-          0.705973,
-          0.708194,
-          32.365086
-        ],
-        "coef": [
-          7.703496,
-          -0.207563,
-          -0.44732,
-          -0.60805,
-          0.366434
-        ],
-        "intercept": 31.86375
-      },
+      "params": {},
       "bands": {
         "0": [
-          -3.78,
+          -3.87,
           1.07
         ],
         "1": [
-          -3.68,
-          1.24
+          -3.71,
+          1.38
         ],
         "2": [
-          -3.38,
-          2.41
+          -3.36,
+          2.55
         ],
         "3": [
-          -4.09,
-          2.94
+          -4.05,
+          3.01
         ],
         "4": [
-          -4.52,
-          3.27
+          -4.51,
+          3.52
         ],
         "5": [
-          -4.74,
-          3.95
+          -4.99,
+          3.79
         ],
         "6": [
-          -6.41,
-          5.65
+          -6.59,
+          5.5
         ],
         "7": [
-          -7.94,
-          7.2
+          -8.08,
+          7.31
         ]
       }
     },
     "wind_mph": {
       "fc_col": "wind_speed_10m",
       "method": "ridge",
-      "n_train": 13839,
+      "n_train": 15175,
       "source_model": "blend:gfs_hrrr+gfs_seamless+knmi_seamless+metno_seamless+ncep_nbm_conus",
-      "span_days": 139,
+      "span_days": 146,
       "use_doy": false,
       "lgbm_eligible": false,
       "recent_holdout": {
         "method": "ridge",
-        "mae": 1.228,
-        "raw_mae": 3.011,
+        "mae": 1.072,
+        "raw_mae": 3.367,
         "n": 1336
       },
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 2.983,
-        "bias": 2.579,
-        "ridge": 0.931
+        "raw": 3.016,
+        "bias": 2.694,
+        "ridge": 0.943
       },
       "params": {
         "features": [
@@ -260,82 +243,82 @@
           "cloud"
         ],
         "scale_mean": [
-          4.487338,
-          3.303996,
-          -0.000995,
-          0.002151,
-          58.790455
+          4.55295,
+          3.321252,
+          -0.000451,
+          0.001698,
+          60.242175
         ],
         "scale_std": [
-          2.80572,
-          2.36719,
-          0.707534,
-          0.706675,
-          33.380025
+          2.930848,
+          2.361259,
+          0.707404,
+          0.706807,
+          32.984236
         ],
         "coef": [
-          0.754693,
-          0.019584,
-          -0.339938,
-          -0.197103,
-          -0.065974
+          0.785018,
+          0.02287,
+          -0.329903,
+          -0.18499,
+          -0.022008
         ],
-        "intercept": 1.590129
+        "intercept": 1.640078
       },
       "bands": {
         "0": [
-          0.56,
-          6.12
+          0.54,
+          6.18
         ],
         "1": [
-          0.84,
-          6.88
+          0.74,
+          6.98
         ],
         "2": [
-          0.32,
-          6.08
+          0.3,
+          6.2
         ],
         "3": [
           0.22,
-          6.08
+          6.32
         ],
         "4": [
-          0.3,
-          6.17
+          0.27,
+          6.47
         ],
         "5": [
-          0.25,
-          6.19
+          0.15,
+          6.35
         ],
         "6": [
-          0.32,
-          5.7
+          0.22,
+          5.88
         ],
         "7": [
-          0.25,
-          5.75
+          0.2,
+          5.83
         ]
       }
     },
     "gust_mph": {
       "fc_col": "wind_gusts_10m",
       "method": "ridge",
-      "n_train": 13839,
+      "n_train": 15175,
       "source_model": "blend:knmi_seamless+metno_seamless+ncep_nbm_conus",
-      "span_days": 139,
+      "span_days": 146,
       "use_doy": false,
       "lgbm_eligible": false,
       "recent_holdout": {
         "method": "ridge",
-        "mae": 3.083,
-        "raw_mae": 3.816,
+        "mae": 3.633,
+        "raw_mae": 4.38,
         "n": 1336
       },
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 3.9,
-        "bias": 4.253,
-        "ridge": 2.674
+        "raw": 3.942,
+        "bias": 4.337,
+        "ridge": 2.762
       },
       "params": {
         "features": [
@@ -346,83 +329,83 @@
           "cloud"
         ],
         "scale_mean": [
-          8.769858,
-          3.303996,
-          -0.000995,
-          0.002151,
-          57.262808
+          8.892573,
+          3.321252,
+          -0.000451,
+          0.001698,
+          58.702691
         ],
         "scale_std": [
-          5.855077,
-          2.36719,
-          0.707534,
-          0.706675,
-          33.914228
+          6.034908,
+          2.361259,
+          0.707404,
+          0.706807,
+          33.487897
         ],
         "coef": [
-          2.820437,
-          0.277187,
-          -0.940503,
-          -0.420656,
-          -0.1586
+          3.035616,
+          0.329937,
+          -0.838169,
+          -0.387623,
+          -0.014685
         ],
-        "intercept": 6.16126
+        "intercept": 6.376625
       },
       "bands": {
         "0": [
-          -0.14,
-          9.95
+          -0.25,
+          9.98
         ],
         "1": [
-          -1.75,
-          7.29
+          -1.85,
+          7.41
         ],
         "2": [
-          -2.14,
-          7.99
+          -2.3,
+          8.1
         ],
         "3": [
-          -2.3,
-          8.25
+          -2.4,
+          8.3
         ],
         "4": [
-          -2.5,
-          8.7
+          -2.76,
+          8.95
         ],
         "5": [
-          -3.2,
-          8.39
+          -3.45,
+          8.15
         ],
         "6": [
-          -3.74,
+          -4.01,
           8.3
         ],
         "7": [
-          -4.45,
-          7.2
+          -4.75,
+          7.3
         ]
       }
     },
     "pressure_abs_hpa": {
       "fc_col": "surface_pressure",
       "method": "ridge",
-      "n_train": 9199,
+      "n_train": 9366,
       "source_model": "blend:icon_seamless+knmi_seamless+metno_seamless+ncep_nbm_conus+ukmo_seamless",
-      "span_days": 469,
+      "span_days": 476,
       "use_doy": true,
       "lgbm_eligible": true,
       "recent_holdout": {
         "method": "ridge",
-        "mae": 0.496,
-        "raw_mae": 0.87,
+        "mae": 0.46,
+        "raw_mae": 1.006,
         "n": 167
       },
-      "last_actual": "2026-11-30 18:00:00+00:00",
+      "last_actual": "2026-12-07 19:00:00+00:00",
       "cv_mae": {
-        "raw": 0.964,
-        "bias": 0.752,
+        "raw": 0.965,
+        "bias": 0.747,
         "ridge": 0.412,
-        "lgbm": 0.5
+        "lgbm": 0.471
       },
       "params": {
         "features": [
@@ -435,38 +418,38 @@
           "cloud"
         ],
         "scale_mean": [
-          963.227837,
+          963.271471,
           0.0,
-          -0.000621,
-          0.001045,
-          -0.278487,
-          0.080843,
-          63.12047
+          -0.000518,
+          0.000973,
+          -0.281549,
+          0.095311,
+          63.329831
         ],
         "scale_std": [
-          8.202684,
+          8.1931,
           1.0,
-          0.707561,
-          0.706651,
-          0.68117,
-          0.672247,
-          34.384227
+          0.707534,
+          0.706678,
+          0.675465,
+          0.674828,
+          34.280742
         ],
         "coef": [
-          8.300343,
+          8.289048,
           0.0,
-          0.357803,
-          -0.031619,
-          -0.032149,
-          0.149389,
-          -0.092973
+          0.353709,
+          -0.02988,
+          -0.031573,
+          0.146746,
+          -0.095151
         ],
-        "intercept": 964.132696
+        "intercept": 964.176823
       },
       "bands": {
         "0": [
-          -1.76,
-          -0.08
+          -1.75,
+          -0.07
         ]
       }
     }

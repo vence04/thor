@@ -1,31 +1,31 @@
 # ThorCast scorecard
 
-Every published forecast, compared hour by hour with the Bear Paw station. Bespoke is what the page showed; raw is the regional model it started from. Positive improvement means bespoke was closer. Updated 2026-11-30 21:11 UTC; station data to 2026-11-30 18:00.
+Every published forecast, compared hour by hour with the Bear Paw station. Bespoke is what the page showed; raw is the regional model it started from. Positive improvement means bespoke was closer. Updated 2026-12-07 21:38 UTC; station data to 2026-12-07 19:00.
 
 ## Last 7 days
 
 | variable | hours | bespoke avg miss | raw avg miss | improvement | bespoke bias |
 |---|---|---|---|---|---|
-| Temperature (F) | 165 | 3.13 | 3.2 | +2% | -0.2 |
-| Humidity (%) | 165 | 7.03 | 5.86 | -20% | -2.3 |
-| Dew point (F) | 165 | 2.72 | 2.72 | +0% | -1.9 |
-| Wind (mph) | 165 | 1.11 | 3.04 | +64% | -0.4 |
-| Gusts (mph) | 165 | 2.77 | 4.55 | +39% | -0.6 |
+| Temperature (F) | 166 | 2.41 | 2.59 | +7% | +0.2 |
+| Humidity (%) | 166 | 5.81 | 5.44 | -7% | +0.2 |
+| Dew point (F) | 166 | 2.06 | 2.06 | -0% | +0.9 |
+| Wind (mph) | 166 | 0.89 | 3.87 | +77% | -0.4 |
+| Gusts (mph) | 166 | 3.02 | 5.25 | +42% | -1.2 |
 
 | rain chance (Brier, 0 = perfect) | hours | wet hours | bespoke | Open-Meteo | always-climatology | improvement |
 |---|---|---|---|---|---|---|
-| Rain chance | 165 | 31 | 0.0628 | 0.0715 | 0.1469 | +12% |
+| Rain chance | 166 | 19 | 0.0361 | 0.0483 | 0.1129 | +25% |
 
 ## Last 28 days
 
 | variable | hours | bespoke avg miss | raw avg miss | improvement | bespoke bias |
 |---|---|---|---|---|---|
-| Temperature (F) | 595 | 5.05 | 3.45 | -46% | +1.5 |
-| Humidity (%) | 595 | 11.06 | 7.47 | -48% | -4.6 |
-| Dew point (F) | 595 | 2.28 | 2.34 | +3% | -1.4 |
-| Wind (mph) | 595 | 0.84 | 2.81 | +70% | -0.1 |
-| Gusts (mph) | 595 | 2.27 | 4.02 | +44% | +0.4 |
+| Temperature (F) | 664 | 4.62 | 3.09 | -49% | +0.7 |
+| Humidity (%) | 664 | 9.96 | 6.86 | -45% | -2.7 |
+| Dew point (F) | 664 | 2.33 | 2.38 | +2% | -1.1 |
+| Wind (mph) | 664 | 0.86 | 3.17 | +73% | -0.1 |
+| Gusts (mph) | 664 | 2.41 | 4.35 | +45% | +0.1 |
 
 | rain chance (Brier, 0 = perfect) | hours | wet hours | bespoke | Open-Meteo | always-climatology | improvement |
 |---|---|---|---|---|---|---|
-| Rain chance | 594 | 47 | 0.0528 | 0.0618 | 0.0665 | +15% |
+| Rain chance | 664 | 63 | 0.0531 | 0.0605 | 0.0812 | +12% |
