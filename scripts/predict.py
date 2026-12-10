@@ -140,6 +140,18 @@ def apply_correction(spec, fc_series, lead_series, ts_index, cloud_series):
     return fc
 
 
+MAX_STALE_H = 12   # a daily-limit 429 keeps a published forecast younger than this
+
+
+def published_age_hours() -> float | None:
+    """Hours since the forecast already on disk was generated, or None if unreadable."""
+    try:
+        gen = pd.Timestamp(json.loads(OUT_PATH.read_text(encoding="utf-8"))["generated_at"])
+    except Exception:
+        return None
+    return (pd.Timestamp.now("UTC") - gen) / pd.Timedelta("1h")
+
+
 def main() -> None:
     model = json.loads(MODEL_JSON.read_text(encoding="utf-8"))
     src = model.get("source_model", "best_match")
@@ -160,7 +172,15 @@ def main() -> None:
     # On 2026-11-18 at 17:12 UTC four 429s in 100 seconds failed the run, and the log
     # could not say which Open-Meteo limit was hit. Print the reply's reason, and after a
     # 429 wait a full minute so a per-minute limit has time to clear.
+    #
+    # Every failure from 2026-12-05 to 2026-12-07 was the free tier's DAILY limit
+    # ("Daily API request limit exceeded"), counted per IP and so shared with everyone
+    # else on GitHub's runners. Retrying cannot clear a daily limit, and the file
+    # already published still holds the right numbers for the right hours (see `epoch`
+    # below), so a daily-limit 429 keeps the last forecast and passes, unless that file
+    # is older than MAX_STALE_H - then the run fails, because the site really is stale.
     js = None
+    daily_limit = False
     for attempt in range(4):
         wait = 10 * (attempt + 1)
         try:
@@ -171,12 +191,23 @@ def main() -> None:
             print(f"open-meteo returned {r.status_code}: {r.text[:200]}")
             if r.status_code not in (429, 500, 502, 503, 504):
                 r.raise_for_status()
+            if r.status_code == 429 and "daily api request limit" in r.text.lower():
+                daily_limit = True
+                break
             if r.status_code == 429:
                 wait = 60
             print("retrying")
         except (requests.exceptions.RequestException, ValueError) as exc:
             print(f"open-meteo call failed ({type(exc).__name__}); retrying")
         time.sleep(wait)
+    if js is None and daily_limit:
+        age_h = published_age_hours()
+        if age_h is not None and age_h < MAX_STALE_H:
+            print(f"::warning::open-meteo daily request limit reached; keeping the "
+                  f"published forecast ({age_h:.1f} h old, limit {MAX_STALE_H} h)")
+            return
+        raise RuntimeError(f"open-meteo daily request limit reached and the published "
+                           f"forecast is {'missing' if age_h is None else f'{age_h:.1f} h old'}")
     if js is None:
         raise RuntimeError("open-meteo did not return a usable forecast after 4 attempts")
 
