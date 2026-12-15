@@ -1,12 +1,12 @@
 {
-  "chosen_at": "2026-12-07T21:38:40.480944+00:00",
+  "chosen_at": "2026-12-15T04:38:59.728718+00:00",
   "by_variable": {
     "dewpoint_f": "blend:ecmwf_aifs025_single+ecmwf_ifs025+gem_seamless+gfs_hrrr+gfs_seamless+icon_seamless+jma_seamless+knmi_seamless+meteofrance_seamless+metno_seamless+ukmo_seamless",
     "gust_mph": "blend:knmi_seamless+metno_seamless+ncep_nbm_conus",
-    "humidity_pct": "blend:ecmwf_aifs025_single+ecmwf_ifs025+gem_seamless+gfs_hrrr+gfs_seamless+icon_seamless+jma_seamless+knmi_seamless+meteofrance_seamless+metno_seamless+ukmo_seamless",
+    "humidity_pct": "stack:ecmwf_aifs025_single=0.328+ecmwf_ifs025=0.212+gfs_hrrr=0.144+gfs_seamless=0.144+icon_seamless=0.127+meteofrance_seamless=0.002",
     "precip_in": "best_match",
     "pressure_abs_hpa": "blend:icon_seamless+knmi_seamless+metno_seamless+ncep_nbm_conus+ukmo_seamless",
-    "temp_f": "blend:knmi_seamless+metno_seamless+ncep_nbm_conus",
+    "temp_f": "ncep_nbm_conus",
     "wind_mph": "blend:gfs_hrrr+gfs_seamless+knmi_seamless+metno_seamless+ncep_nbm_conus"
   }
 }

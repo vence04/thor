@@ -2,45 +2,45 @@
 
 Source model: `best_match`. Rolling-origin CV, 4 folds. Winner must beat raw MAE by >2%.
 
-## temp_f  (n=8376, method=**ridge**)
+## temp_f  (n=9752, method=**ridge**)
 | method | CV MAE |
 |--------|--------|
-| raw | 4.019 |
-| bias | 3.860 |
-| ridge | 2.914 |
+| raw | 4.574 |
+| bias | 3.701 |
+| ridge | 2.961 |
 
-## humidity_pct  (n=8376, method=**raw**)
+## humidity_pct  (n=9752, method=**raw**)
 | method | CV MAE |
 |--------|--------|
-| raw | 9.633 |
-| bias | 10.827 |
-| ridge | 8.229 |
+| raw | 8.408 |
+| bias | 8.746 |
+| ridge | 7.449 |
 
-## dewpoint_f  (n=8376, method=**raw**)
+## dewpoint_f  (n=9752, method=**ridge**)
 | method | CV MAE |
 |--------|--------|
-| raw | 2.743 |
-| bias | 2.559 |
-| ridge | 2.546 |
+| raw | 2.802 |
+| bias | 2.591 |
+| ridge | 2.568 |
 
-## wind_mph  (n=15175, method=**ridge**)
+## wind_mph  (n=16551, method=**ridge**)
 | method | CV MAE |
 |--------|--------|
-| raw | 3.016 |
-| bias | 2.694 |
-| ridge | 0.943 |
+| raw | 3.022 |
+| bias | 2.711 |
+| ridge | 0.922 |
 
-## gust_mph  (n=15175, method=**ridge**)
+## gust_mph  (n=16551, method=**ridge**)
 | method | CV MAE |
 |--------|--------|
-| raw | 3.942 |
-| bias | 4.337 |
-| ridge | 2.762 |
+| raw | 3.964 |
+| bias | 4.299 |
+| ridge | 2.676 |
 
-## pressure_abs_hpa  (n=9366, method=**ridge**)
+## pressure_abs_hpa  (n=9538, method=**ridge**)
 | method | CV MAE |
 |--------|--------|
-| raw | 0.965 |
-| bias | 0.747 |
-| ridge | 0.412 |
-| lgbm | 0.471 |
+| raw | 0.963 |
+| bias | 0.739 |
+| ridge | 0.414 |
+| lgbm | 0.464 |
