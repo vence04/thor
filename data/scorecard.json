@@ -1,750 +1,741 @@
 {
-  "generated_at": "2026-12-15T04:39:00.167808+00:00",
-  "forecasts_read": 84,
-  "actuals_end": "2026-12-15 01:00:00+00:00",
+  "generated_at": "2026-12-21T17:53:31.711693+00:00",
+  "forecasts_read": 87,
+  "actuals_end": "2026-12-21 15:00:00+00:00",
   "windows": {
     "last_7_days": {
       "temp_f": {
-        "pairs": 968,
-        "hours": 165,
+        "pairs": 1664,
+        "hours": 166,
         "published_methods": {
           "ridge": 1.0
         },
-        "bespoke_mae": 2.51,
-        "raw_mae": 3.13,
-        "bespoke_bias": -1.49,
-        "raw_bias": -2.72,
-        "improvement_pct": 19.9,
+        "bespoke_mae": 2.34,
+        "raw_mae": 2.27,
+        "bespoke_bias": -0.02,
+        "raw_bias": -1.18,
+        "improvement_pct": -2.8,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
+            "pairs": 168,
+            "hours": 135,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.01,
-            "raw_mae": 2.22,
-            "bespoke_bias": -0.23,
-            "raw_bias": -2.07,
-            "improvement_pct": 9.7
+            "bespoke_mae": 2.31,
+            "raw_mae": 2.23,
+            "bespoke_bias": 0.05,
+            "raw_bias": -1.5,
+            "improvement_pct": -3.7
           },
           "6-24h": {
-            "pairs": 236,
-            "hours": 165,
-            "published_methods": {
-              "ridge": 1.0
-            },
-            "bespoke_mae": 2.53,
-            "raw_mae": 2.78,
-            "bespoke_bias": -1.36,
-            "raw_bias": -2.19,
-            "improvement_pct": 9.3
-          },
-          "24-48h": {
-            "pairs": 328,
-            "hours": 165,
-            "published_methods": {
-              "ridge": 1.0
-            },
-            "bespoke_mae": 2.68,
-            "raw_mae": 3.31,
-            "bespoke_bias": -1.62,
-            "raw_bias": -2.79,
-            "improvement_pct": 19.1
-          },
-          "48-72h": {
-            "pairs": 329,
+            "pairs": 478,
             "hours": 165,
             "published_methods": {
               "ridge": 1.0
             },
             "bespoke_mae": 2.44,
-            "raw_mae": 3.4,
-            "bespoke_bias": -1.73,
-            "raw_bias": -3.17,
-            "improvement_pct": 28.3
+            "raw_mae": 2.28,
+            "bespoke_bias": -0.31,
+            "raw_bias": -1.43,
+            "improvement_pct": -6.9
+          },
+          "24-48h": {
+            "pairs": 568,
+            "hours": 166,
+            "published_methods": {
+              "ridge": 1.0
+            },
+            "bespoke_mae": 2.25,
+            "raw_mae": 2.05,
+            "bespoke_bias": 0.04,
+            "raw_bias": -1.13,
+            "improvement_pct": -9.8
+          },
+          "48-72h": {
+            "pairs": 450,
+            "hours": 166,
+            "published_methods": {
+              "ridge": 1.0
+            },
+            "bespoke_mae": 2.34,
+            "raw_mae": 2.56,
+            "bespoke_bias": 0.18,
+            "raw_bias": -0.85,
+            "improvement_pct": 8.4
           }
         }
       },
       "humidity_pct": {
-        "pairs": 968,
-        "hours": 165,
+        "pairs": 1664,
+        "hours": 166,
         "published_methods": {
           "raw": 1.0
         },
-        "bespoke_mae": 5.9,
-        "raw_mae": 5.9,
-        "bespoke_bias": -0.43,
-        "raw_bias": -0.43,
+        "bespoke_mae": 5.5,
+        "raw_mae": 5.5,
+        "bespoke_bias": -2.84,
+        "raw_bias": -2.84,
         "improvement_pct": 0.0,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
+            "pairs": 168,
+            "hours": 135,
             "published_methods": {
               "raw": 1.0
             },
-            "bespoke_mae": 4.49,
-            "raw_mae": 4.49,
-            "bespoke_bias": 0.5,
-            "raw_bias": 0.5,
+            "bespoke_mae": 5.95,
+            "raw_mae": 5.95,
+            "bespoke_bias": -2.59,
+            "raw_bias": -2.59,
             "improvement_pct": 0.0
           },
           "6-24h": {
-            "pairs": 236,
+            "pairs": 478,
             "hours": 165,
             "published_methods": {
               "raw": 1.0
             },
-            "bespoke_mae": 5.84,
-            "raw_mae": 5.84,
-            "bespoke_bias": -0.69,
-            "raw_bias": -0.69,
+            "bespoke_mae": 5.88,
+            "raw_mae": 5.88,
+            "bespoke_bias": -3.07,
+            "raw_bias": -3.07,
             "improvement_pct": 0.0
           },
           "24-48h": {
-            "pairs": 328,
-            "hours": 165,
+            "pairs": 568,
+            "hours": 166,
             "published_methods": {
               "raw": 1.0
             },
-            "bespoke_mae": 5.75,
-            "raw_mae": 5.75,
-            "bespoke_bias": -0.26,
-            "raw_bias": -0.26,
+            "bespoke_mae": 5.58,
+            "raw_mae": 5.58,
+            "bespoke_bias": -3.19,
+            "raw_bias": -3.19,
             "improvement_pct": 0.0
           },
           "48-72h": {
-            "pairs": 329,
-            "hours": 165,
+            "pairs": 450,
+            "hours": 166,
             "published_methods": {
               "raw": 1.0
             },
-            "bespoke_mae": 6.42,
-            "raw_mae": 6.42,
-            "bespoke_bias": -0.63,
-            "raw_bias": -0.63,
+            "bespoke_mae": 4.8,
+            "raw_mae": 4.8,
+            "bespoke_bias": -2.24,
+            "raw_bias": -2.24,
             "improvement_pct": 0.0
           }
         }
       },
       "dewpoint_f": {
-        "pairs": 968,
-        "hours": 165,
+        "pairs": 1664,
+        "hours": 166,
         "published_methods": {
-          "raw": 0.825,
-          "ridge": 0.175
+          "ridge": 0.864,
+          "raw": 0.136
         },
-        "bespoke_mae": 2.42,
-        "raw_mae": 2.66,
-        "bespoke_bias": -2.09,
-        "raw_bias": -2.44,
-        "improvement_pct": 9.0,
+        "bespoke_mae": 1.73,
+        "raw_mae": 2.42,
+        "bespoke_bias": -0.1,
+        "raw_bias": -2.14,
+        "improvement_pct": 28.5,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
+            "pairs": 168,
+            "hours": 135,
             "published_methods": {
-              "raw": 1.0
+              "ridge": 0.964,
+              "raw": 0.036
             },
-            "bespoke_mae": 1.82,
-            "raw_mae": 1.82,
-            "bespoke_bias": -1.73,
-            "raw_bias": -1.73,
-            "improvement_pct": 0.0
+            "bespoke_mae": 1.72,
+            "raw_mae": 2.74,
+            "bespoke_bias": -0.67,
+            "raw_bias": -2.58,
+            "improvement_pct": 37.3
           },
           "6-24h": {
-            "pairs": 236,
+            "pairs": 478,
             "hours": 165,
             "published_methods": {
-              "raw": 0.97,
-              "ridge": 0.03
+              "ridge": 0.935,
+              "raw": 0.065
             },
-            "bespoke_mae": 2.39,
-            "raw_mae": 2.43,
-            "bespoke_bias": -2.22,
-            "raw_bias": -2.28,
-            "improvement_pct": 1.3
+            "bespoke_mae": 1.62,
+            "raw_mae": 2.65,
+            "bespoke_bias": -0.24,
+            "raw_bias": -2.51,
+            "improvement_pct": 38.9
           },
           "24-48h": {
-            "pairs": 328,
-            "hours": 165,
+            "pairs": 568,
+            "hours": 166,
             "published_methods": {
-              "raw": 0.832,
-              "ridge": 0.168
+              "ridge": 0.861,
+              "raw": 0.139
             },
-            "bespoke_mae": 2.35,
-            "raw_mae": 2.6,
-            "bespoke_bias": -2.0,
-            "raw_bias": -2.39,
-            "improvement_pct": 9.3
+            "bespoke_mae": 1.63,
+            "raw_mae": 2.47,
+            "bespoke_bias": 0.01,
+            "raw_bias": -2.04,
+            "improvement_pct": 33.8
           },
           "48-72h": {
-            "pairs": 329,
-            "hours": 165,
+            "pairs": 450,
+            "hours": 166,
             "published_methods": {
-              "raw": 0.675,
-              "ridge": 0.325
+              "ridge": 0.756,
+              "raw": 0.244
             },
-            "bespoke_mae": 2.63,
-            "raw_mae": 3.07,
-            "bespoke_bias": -2.16,
-            "raw_bias": -2.77,
-            "improvement_pct": 14.2
+            "bespoke_mae": 1.98,
+            "raw_mae": 2.0,
+            "bespoke_bias": 0.14,
+            "raw_bias": -1.71,
+            "improvement_pct": 1.2
           }
         }
       },
       "wind_mph": {
-        "pairs": 968,
-        "hours": 165,
+        "pairs": 1664,
+        "hours": 166,
         "published_methods": {
           "ridge": 1.0
         },
-        "bespoke_mae": 0.94,
-        "raw_mae": 3.05,
-        "bespoke_bias": -0.06,
-        "raw_bias": 2.94,
-        "improvement_pct": 69.1,
+        "bespoke_mae": 1.04,
+        "raw_mae": 2.76,
+        "bespoke_bias": 0.19,
+        "raw_bias": 2.63,
+        "improvement_pct": 62.1,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
+            "pairs": 168,
+            "hours": 135,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.71,
-            "raw_mae": 2.94,
-            "bespoke_bias": 0.08,
-            "raw_bias": 2.89,
-            "improvement_pct": 75.8
+            "bespoke_mae": 1.1,
+            "raw_mae": 2.87,
+            "bespoke_bias": 0.12,
+            "raw_bias": 2.71,
+            "improvement_pct": 61.8
           },
           "6-24h": {
-            "pairs": 236,
+            "pairs": 478,
             "hours": 165,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.95,
-            "raw_mae": 3.15,
-            "bespoke_bias": -0.02,
-            "raw_bias": 3.07,
-            "improvement_pct": 70.0
+            "bespoke_mae": 0.96,
+            "raw_mae": 2.68,
+            "bespoke_bias": 0.24,
+            "raw_bias": 2.57,
+            "improvement_pct": 64.2
           },
           "24-48h": {
-            "pairs": 328,
-            "hours": 165,
+            "pairs": 568,
+            "hours": 166,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.99,
-            "raw_mae": 3.07,
-            "bespoke_bias": -0.09,
-            "raw_bias": 2.92,
-            "improvement_pct": 67.7
+            "bespoke_mae": 1.07,
+            "raw_mae": 2.83,
+            "bespoke_bias": 0.21,
+            "raw_bias": 2.67,
+            "improvement_pct": 62.2
           },
           "48-72h": {
-            "pairs": 329,
-            "hours": 165,
+            "pairs": 450,
+            "hours": 166,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.94,
-            "raw_mae": 2.97,
-            "bespoke_bias": -0.08,
-            "raw_bias": 2.88,
-            "improvement_pct": 68.4
+            "bespoke_mae": 1.09,
+            "raw_mae": 2.71,
+            "bespoke_bias": 0.15,
+            "raw_bias": 2.59,
+            "improvement_pct": 59.9
           }
         }
       },
       "gust_mph": {
-        "pairs": 968,
-        "hours": 165,
+        "pairs": 1664,
+        "hours": 166,
         "published_methods": {
           "ridge": 1.0
         },
-        "bespoke_mae": 2.53,
-        "raw_mae": 4.79,
-        "bespoke_bias": 0.74,
-        "raw_bias": 4.44,
-        "improvement_pct": 47.1,
+        "bespoke_mae": 2.84,
+        "raw_mae": 4.82,
+        "bespoke_bias": 1.47,
+        "raw_bias": 4.34,
+        "improvement_pct": 41.0,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
+            "pairs": 168,
+            "hours": 135,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.11,
-            "raw_mae": 4.51,
-            "bespoke_bias": 0.9,
-            "raw_bias": 4.34,
-            "improvement_pct": 53.3
+            "bespoke_mae": 2.71,
+            "raw_mae": 4.89,
+            "bespoke_bias": 1.12,
+            "raw_bias": 4.41,
+            "improvement_pct": 44.7
           },
           "6-24h": {
-            "pairs": 236,
+            "pairs": 478,
             "hours": 165,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.33,
-            "raw_mae": 4.48,
-            "bespoke_bias": 0.5,
-            "raw_bias": 4.14,
-            "improvement_pct": 48.1
+            "bespoke_mae": 2.48,
+            "raw_mae": 4.39,
+            "bespoke_bias": 1.31,
+            "raw_bias": 3.96,
+            "improvement_pct": 43.5
           },
           "24-48h": {
-            "pairs": 328,
-            "hours": 165,
+            "pairs": 568,
+            "hours": 166,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.51,
-            "raw_mae": 4.56,
-            "bespoke_bias": 0.6,
-            "raw_bias": 4.18,
-            "improvement_pct": 45.0
+            "bespoke_mae": 2.85,
+            "raw_mae": 4.79,
+            "bespoke_bias": 1.49,
+            "raw_bias": 4.3,
+            "improvement_pct": 40.5
           },
           "48-72h": {
-            "pairs": 329,
-            "hours": 165,
+            "pairs": 450,
+            "hours": 166,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.8,
-            "raw_mae": 5.29,
-            "bespoke_bias": 1.01,
-            "raw_bias": 4.94,
-            "improvement_pct": 47.1
+            "bespoke_mae": 3.26,
+            "raw_mae": 5.28,
+            "bespoke_bias": 1.77,
+            "raw_bias": 4.76,
+            "improvement_pct": 38.2
           }
         }
       },
       "precip_prob": {
-        "pairs": 968,
-        "hours": 165,
-        "wet_hours": 2,
-        "bespoke_brier": 0.0167,
-        "raw_brier": 0.0216,
-        "climatology_brier": 0.0112,
-        "improvement_pct": 22.8,
+        "pairs": 1664,
+        "hours": 166,
+        "wet_hours": 21,
+        "bespoke_brier": 0.1178,
+        "raw_brier": 0.1233,
+        "climatology_brier": 0.0815,
+        "improvement_pct": 4.5,
         "by_lead": {
           "0-6h": {
-            "pairs": 75,
-            "hours": 71,
-            "wet_hours": 1,
-            "bespoke_brier": 0.0143,
-            "raw_brier": 0.0137,
-            "climatology_brier": 0.0132,
-            "improvement_pct": -4.3
+            "pairs": 168,
+            "hours": 135,
+            "wet_hours": 13,
+            "bespoke_brier": 0.1421,
+            "raw_brier": 0.1276,
+            "climatology_brier": 0.0813,
+            "improvement_pct": -11.4
           },
           "6-24h": {
-            "pairs": 236,
+            "pairs": 478,
             "hours": 165,
-            "wet_hours": 2,
-            "bespoke_brier": 0.014,
-            "raw_brier": 0.0139,
-            "climatology_brier": 0.0126,
-            "improvement_pct": -1.1
+            "wet_hours": 21,
+            "bespoke_brier": 0.1079,
+            "raw_brier": 0.0924,
+            "climatology_brier": 0.0801,
+            "improvement_pct": -16.8
           },
           "24-48h": {
-            "pairs": 328,
-            "hours": 165,
-            "wet_hours": 2,
-            "bespoke_brier": 0.0204,
-            "raw_brier": 0.0241,
-            "climatology_brier": 0.0091,
-            "improvement_pct": 15.5
+            "pairs": 568,
+            "hours": 166,
+            "wet_hours": 21,
+            "bespoke_brier": 0.1295,
+            "raw_brier": 0.1363,
+            "climatology_brier": 0.0846,
+            "improvement_pct": 5.0
           },
           "48-72h": {
-            "pairs": 329,
-            "hours": 165,
-            "wet_hours": 2,
-            "bespoke_brier": 0.0155,
-            "raw_brier": 0.0265,
-            "climatology_brier": 0.012,
-            "improvement_pct": 41.7
+            "pairs": 450,
+            "hours": 166,
+            "wet_hours": 21,
+            "bespoke_brier": 0.1046,
+            "raw_brier": 0.1383,
+            "climatology_brier": 0.0792,
+            "improvement_pct": 24.4
           }
         }
       }
     },
     "last_28_days": {
       "temp_f": {
-        "pairs": 5282,
-        "hours": 663,
+        "pairs": 5212,
+        "hours": 664,
         "published_methods": {
-          "ridge": 0.616,
-          "raw": 0.36,
-          "bias": 0.024
+          "ridge": 0.937,
+          "raw": 0.063
         },
-        "bespoke_mae": 3.49,
-        "raw_mae": 3.64,
-        "bespoke_bias": -1.63,
-        "raw_bias": -2.6,
-        "improvement_pct": 4.0,
+        "bespoke_mae": 2.58,
+        "raw_mae": 2.72,
+        "bespoke_bias": -0.25,
+        "raw_bias": -1.43,
+        "improvement_pct": 5.3,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
+            "pairs": 456,
+            "hours": 409,
             "published_methods": {
-              "ridge": 0.681,
-              "raw": 0.319
+              "ridge": 1.0
             },
-            "bespoke_mae": 3.19,
-            "raw_mae": 3.38,
-            "bespoke_bias": -1.48,
-            "raw_bias": -2.76,
-            "improvement_pct": 5.8
+            "bespoke_mae": 2.44,
+            "raw_mae": 2.59,
+            "bespoke_bias": -0.01,
+            "raw_bias": -1.77,
+            "improvement_pct": 5.9
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
             "published_methods": {
-              "ridge": 0.66,
-              "raw": 0.34
+              "ridge": 0.984,
+              "raw": 0.016
             },
-            "bespoke_mae": 3.26,
-            "raw_mae": 3.41,
-            "bespoke_bias": -1.79,
-            "raw_bias": -2.6,
-            "improvement_pct": 4.7
+            "bespoke_mae": 2.55,
+            "raw_mae": 2.64,
+            "bespoke_bias": -0.48,
+            "raw_bias": -1.64,
+            "improvement_pct": 3.4
           },
           "24-48h": {
-            "pairs": 1789,
-            "hours": 661,
+            "pairs": 1765,
+            "hours": 662,
             "published_methods": {
-              "ridge": 0.617,
-              "raw": 0.374,
-              "bias": 0.01
+              "ridge": 0.938,
+              "raw": 0.062
             },
-            "bespoke_mae": 3.55,
-            "raw_mae": 3.62,
-            "bespoke_bias": -1.71,
-            "raw_bias": -2.56,
-            "improvement_pct": 1.8
+            "bespoke_mae": 2.59,
+            "raw_mae": 2.59,
+            "bespoke_bias": -0.16,
+            "raw_bias": -1.33,
+            "improvement_pct": 0.2
           },
           "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
+            "pairs": 1650,
+            "hours": 661,
             "published_methods": {
-              "ridge": 0.569,
-              "raw": 0.371,
-              "bias": 0.061
+              "ridge": 0.882,
+              "raw": 0.118
             },
-            "bespoke_mae": 3.67,
-            "raw_mae": 3.87,
-            "bespoke_bias": -1.47,
-            "raw_bias": -2.61,
-            "improvement_pct": 5.2
+            "bespoke_mae": 2.63,
+            "raw_mae": 2.97,
+            "bespoke_bias": -0.22,
+            "raw_bias": -1.28,
+            "improvement_pct": 11.3
           }
         }
       },
       "humidity_pct": {
-        "pairs": 5282,
-        "hours": 663,
+        "pairs": 5212,
+        "hours": 664,
         "published_methods": {
-          "raw": 0.697,
-          "ridge": 0.279,
-          "bias": 0.024
+          "raw": 0.717,
+          "ridge": 0.283
         },
-        "bespoke_mae": 7.65,
-        "raw_mae": 7.06,
-        "bespoke_bias": 1.56,
-        "raw_bias": 2.81,
-        "improvement_pct": -8.3,
+        "bespoke_mae": 6.07,
+        "raw_mae": 5.66,
+        "bespoke_bias": -1.65,
+        "raw_bias": -0.82,
+        "improvement_pct": -7.3,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
+            "pairs": 456,
+            "hours": 409,
             "published_methods": {
-              "raw": 0.702,
-              "ridge": 0.298
+              "raw": 0.724,
+              "ridge": 0.276
             },
-            "bespoke_mae": 6.34,
-            "raw_mae": 5.64,
-            "bespoke_bias": 0.17,
-            "raw_bias": 1.73,
-            "improvement_pct": -12.4
+            "bespoke_mae": 5.94,
+            "raw_mae": 5.3,
+            "bespoke_bias": -1.99,
+            "raw_bias": -0.54,
+            "improvement_pct": -12.2
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
+            "published_methods": {
+              "raw": 0.723,
+              "ridge": 0.277
+            },
+            "bespoke_mae": 6.11,
+            "raw_mae": 5.6,
+            "bespoke_bias": -2.11,
+            "raw_bias": -1.26,
+            "improvement_pct": -9.1
+          },
+          "24-48h": {
+            "pairs": 1765,
+            "hours": 662,
+            "published_methods": {
+              "raw": 0.718,
+              "ridge": 0.282
+            },
+            "bespoke_mae": 6.07,
+            "raw_mae": 5.56,
+            "bespoke_bias": -1.92,
+            "raw_bias": -1.08,
+            "improvement_pct": -9.2
+          },
+          "48-72h": {
+            "pairs": 1650,
+            "hours": 661,
             "published_methods": {
               "raw": 0.711,
               "ridge": 0.289
             },
-            "bespoke_mae": 6.47,
-            "raw_mae": 5.94,
-            "bespoke_bias": 0.34,
-            "raw_bias": 1.23,
-            "improvement_pct": -9.0
-          },
-          "24-48h": {
-            "pairs": 1789,
-            "hours": 661,
-            "published_methods": {
-              "raw": 0.712,
-              "ridge": 0.278,
-              "bias": 0.01
-            },
-            "bespoke_mae": 7.23,
-            "raw_mae": 6.67,
-            "bespoke_bias": 1.54,
-            "raw_bias": 2.48,
-            "improvement_pct": -8.4
-          },
-          "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
-            "published_methods": {
-              "raw": 0.672,
-              "ridge": 0.267,
-              "bias": 0.061
-            },
-            "bespoke_mae": 9.22,
-            "raw_mae": 8.59,
-            "bespoke_bias": 2.8,
-            "raw_bias": 4.54,
-            "improvement_pct": -7.3
+            "bespoke_mae": 6.08,
+            "raw_mae": 5.92,
+            "bespoke_bias": -0.88,
+            "raw_bias": -0.26,
+            "improvement_pct": -2.7
           }
         }
       },
       "dewpoint_f": {
-        "pairs": 5282,
-        "hours": 663,
+        "pairs": 5212,
+        "hours": 664,
         "published_methods": {
-          "raw": 0.793,
-          "ridge": 0.186,
-          "bias": 0.022
+          "raw": 0.536,
+          "ridge": 0.464
         },
-        "bespoke_mae": 2.52,
-        "raw_mae": 2.57,
-        "bespoke_bias": -1.37,
-        "raw_bias": -1.67,
-        "improvement_pct": 1.7,
+        "bespoke_mae": 2.2,
+        "raw_mae": 2.46,
+        "bespoke_bias": -0.75,
+        "raw_bias": -1.71,
+        "improvement_pct": 10.7,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
+            "pairs": 456,
+            "hours": 409,
             "published_methods": {
-              "raw": 0.801,
-              "ridge": 0.199
+              "ridge": 0.539,
+              "raw": 0.461
             },
-            "bespoke_mae": 2.5,
-            "raw_mae": 2.51,
-            "bespoke_bias": -1.67,
-            "raw_bias": -1.96,
-            "improvement_pct": 0.5
+            "bespoke_mae": 1.85,
+            "raw_mae": 2.24,
+            "bespoke_bias": -0.74,
+            "raw_bias": -1.72,
+            "improvement_pct": 17.3
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
             "published_methods": {
-              "raw": 0.807,
-              "ridge": 0.193
+              "ridge": 0.518,
+              "raw": 0.482
             },
-            "bespoke_mae": 2.57,
-            "raw_mae": 2.56,
-            "bespoke_bias": -1.62,
-            "raw_bias": -1.97,
-            "improvement_pct": -0.2
+            "bespoke_mae": 2.04,
+            "raw_mae": 2.4,
+            "bespoke_bias": -0.7,
+            "raw_bias": -1.84,
+            "improvement_pct": 15.1
           },
           "24-48h": {
-            "pairs": 1789,
-            "hours": 661,
+            "pairs": 1765,
+            "hours": 662,
             "published_methods": {
-              "raw": 0.805,
-              "ridge": 0.186,
-              "bias": 0.01
+              "raw": 0.535,
+              "ridge": 0.465
             },
-            "bespoke_mae": 2.48,
-            "raw_mae": 2.54,
-            "bespoke_bias": -1.34,
-            "raw_bias": -1.67,
-            "improvement_pct": 2.3
+            "bespoke_mae": 2.14,
+            "raw_mae": 2.45,
+            "bespoke_bias": -0.71,
+            "raw_bias": -1.7,
+            "improvement_pct": 12.9
           },
           "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
+            "pairs": 1650,
+            "hours": 661,
             "published_methods": {
-              "raw": 0.767,
-              "ridge": 0.177,
-              "bias": 0.055
+              "raw": 0.602,
+              "ridge": 0.398
             },
-            "bespoke_mae": 2.55,
-            "raw_mae": 2.62,
-            "bespoke_bias": -1.14,
-            "raw_bias": -1.4,
-            "improvement_pct": 2.8
+            "bespoke_mae": 2.49,
+            "raw_mae": 2.58,
+            "bespoke_bias": -0.83,
+            "raw_bias": -1.63,
+            "improvement_pct": 3.6
           }
         }
       },
       "wind_mph": {
-        "pairs": 5282,
-        "hours": 663,
+        "pairs": 5212,
+        "hours": 664,
         "published_methods": {
           "ridge": 1.0
         },
-        "bespoke_mae": 0.88,
-        "raw_mae": 3.05,
-        "bespoke_bias": -0.25,
-        "raw_bias": 2.91,
-        "improvement_pct": 71.2,
+        "bespoke_mae": 0.98,
+        "raw_mae": 3.22,
+        "bespoke_bias": -0.12,
+        "raw_bias": 3.1,
+        "improvement_pct": 69.4,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
+            "pairs": 456,
+            "hours": 409,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.82,
-            "raw_mae": 3.09,
-            "bespoke_bias": -0.19,
-            "raw_bias": 3.03,
-            "improvement_pct": 73.3
+            "bespoke_mae": 1.0,
+            "raw_mae": 3.19,
+            "bespoke_bias": -0.12,
+            "raw_bias": 3.1,
+            "improvement_pct": 68.8
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.88,
-            "raw_mae": 3.12,
-            "bespoke_bias": -0.24,
-            "raw_bias": 3.01,
-            "improvement_pct": 72.0
+            "bespoke_mae": 0.96,
+            "raw_mae": 3.25,
+            "bespoke_bias": -0.07,
+            "raw_bias": 3.16,
+            "improvement_pct": 70.7
           },
           "24-48h": {
-            "pairs": 1789,
+            "pairs": 1765,
+            "hours": 662,
+            "published_methods": {
+              "ridge": 1.0
+            },
+            "bespoke_mae": 0.97,
+            "raw_mae": 3.22,
+            "bespoke_bias": -0.09,
+            "raw_bias": 3.1,
+            "improvement_pct": 69.9
+          },
+          "48-72h": {
+            "pairs": 1650,
             "hours": 661,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 0.87,
-            "raw_mae": 3.02,
-            "bespoke_bias": -0.25,
-            "raw_bias": 2.88,
-            "improvement_pct": 71.3
-          },
-          "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
-            "published_methods": {
-              "ridge": 1.0
-            },
-            "bespoke_mae": 0.9,
-            "raw_mae": 3.0,
-            "bespoke_bias": -0.28,
-            "raw_bias": 2.84,
-            "improvement_pct": 70.0
+            "bespoke_mae": 1.02,
+            "raw_mae": 3.2,
+            "bespoke_bias": -0.18,
+            "raw_bias": 3.06,
+            "improvement_pct": 68.2
           }
         }
       },
       "gust_mph": {
-        "pairs": 5282,
-        "hours": 663,
+        "pairs": 5212,
+        "hours": 664,
         "published_methods": {
           "ridge": 1.0
         },
-        "bespoke_mae": 2.38,
-        "raw_mae": 4.01,
-        "bespoke_bias": -0.33,
-        "raw_bias": 3.22,
-        "improvement_pct": 40.7,
+        "bespoke_mae": 2.77,
+        "raw_mae": 4.91,
+        "bespoke_bias": 0.21,
+        "raw_bias": 4.22,
+        "improvement_pct": 43.6,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
+            "pairs": 456,
+            "hours": 409,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.34,
-            "raw_mae": 3.86,
-            "bespoke_bias": -0.47,
-            "raw_bias": 3.08,
-            "improvement_pct": 39.2
+            "bespoke_mae": 2.72,
+            "raw_mae": 4.8,
+            "bespoke_bias": 0.0,
+            "raw_bias": 4.09,
+            "improvement_pct": 43.4
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.36,
-            "raw_mae": 4.03,
-            "bespoke_bias": -0.47,
-            "raw_bias": 3.25,
-            "improvement_pct": 41.5
+            "bespoke_mae": 2.65,
+            "raw_mae": 4.75,
+            "bespoke_bias": 0.09,
+            "raw_bias": 4.07,
+            "improvement_pct": 44.1
           },
           "24-48h": {
-            "pairs": 1789,
+            "pairs": 1765,
+            "hours": 662,
+            "published_methods": {
+              "ridge": 1.0
+            },
+            "bespoke_mae": 2.69,
+            "raw_mae": 4.79,
+            "bespoke_bias": 0.27,
+            "raw_bias": 4.16,
+            "improvement_pct": 43.8
+          },
+          "48-72h": {
+            "pairs": 1650,
             "hours": 661,
             "published_methods": {
               "ridge": 1.0
             },
-            "bespoke_mae": 2.31,
-            "raw_mae": 3.94,
-            "bespoke_bias": -0.28,
-            "raw_bias": 3.22,
-            "improvement_pct": 41.4
-          },
-          "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
-            "published_methods": {
-              "ridge": 1.0
-            },
-            "bespoke_mae": 2.46,
-            "raw_mae": 4.1,
-            "bespoke_bias": -0.23,
-            "raw_bias": 3.22,
-            "improvement_pct": 39.9
+            "bespoke_mae": 2.97,
+            "raw_mae": 5.21,
+            "bespoke_bias": 0.3,
+            "raw_bias": 4.45,
+            "improvement_pct": 42.9
           }
         }
       },
       "precip_prob": {
-        "pairs": 5282,
-        "hours": 663,
-        "wet_hours": 54,
-        "bespoke_brier": 0.0404,
-        "raw_brier": 0.0446,
-        "climatology_brier": 0.0746,
-        "improvement_pct": 9.5,
+        "pairs": 5212,
+        "hours": 664,
+        "wet_hours": 75,
+        "bespoke_brier": 0.067,
+        "raw_brier": 0.0737,
+        "climatology_brier": 0.0986,
+        "improvement_pct": 9.1,
         "by_lead": {
           "0-6h": {
-            "pairs": 423,
-            "hours": 399,
-            "wet_hours": 40,
-            "bespoke_brier": 0.0256,
-            "raw_brier": 0.0296,
-            "climatology_brier": 0.0913,
-            "improvement_pct": 13.2
+            "pairs": 456,
+            "hours": 409,
+            "wet_hours": 53,
+            "bespoke_brier": 0.076,
+            "raw_brier": 0.0744,
+            "climatology_brier": 0.111,
+            "improvement_pct": -2.1
           },
           "6-24h": {
-            "pairs": 1286,
+            "pairs": 1341,
             "hours": 653,
-            "wet_hours": 54,
-            "bespoke_brier": 0.033,
-            "raw_brier": 0.035,
-            "climatology_brier": 0.0795,
-            "improvement_pct": 5.5
+            "wet_hours": 75,
+            "bespoke_brier": 0.0675,
+            "raw_brier": 0.0656,
+            "climatology_brier": 0.1017,
+            "improvement_pct": -2.9
           },
           "24-48h": {
-            "pairs": 1789,
-            "hours": 661,
-            "wet_hours": 54,
-            "bespoke_brier": 0.0416,
-            "raw_brier": 0.0456,
-            "climatology_brier": 0.074,
-            "improvement_pct": 8.8
+            "pairs": 1765,
+            "hours": 662,
+            "wet_hours": 75,
+            "bespoke_brier": 0.069,
+            "raw_brier": 0.0759,
+            "climatology_brier": 0.0992,
+            "improvement_pct": 9.1
           },
           "48-72h": {
-            "pairs": 1784,
-            "hours": 660,
-            "wet_hours": 54,
-            "bespoke_brier": 0.0479,
-            "raw_brier": 0.0541,
-            "climatology_brier": 0.0676,
-            "improvement_pct": 11.4
+            "pairs": 1650,
+            "hours": 661,
+            "wet_hours": 75,
+            "bespoke_brier": 0.062,
+            "raw_brier": 0.0779,
+            "climatology_brier": 0.0919,
+            "improvement_pct": 20.3
           }
         }
       }
